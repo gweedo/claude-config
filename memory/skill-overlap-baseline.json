@@ -31,5 +31,16 @@
     "recommendation": "Keep (customized)",
     "recommendation_reason": "Community TDD skills run TDD cycles but lack the user's plan-first / approval-gated workflow (Discover → Plan → Approve → Write). The agent's staged approach is a deliberate convention, not a gap to fill.",
     "first_flagged": "2026-11-10"
+  },
+  {
+    "artifact": "playwright-cli",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/ux-studio/skills/playwright-cli/SKILL.md",
+    "overlap_name": "playwright",
+    "source": "live-marketplace",
+    "overlap_url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/.claude-plugin/marketplace.json",
+    "recommendation": "Monitor",
+    "recommendation_reason": "The official Playwright MCP server (by Microsoft) provides native browser automation tooling; user's playwright-cli skill delivers CLI-based Playwright instructions. The MCP approach may supersede CLI usage over time — worth monitoring for parity.",
+    "first_flagged": "2026-11-30"
   }
 ]

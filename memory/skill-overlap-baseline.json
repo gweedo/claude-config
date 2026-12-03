@@ -31,5 +31,55 @@
     "recommendation": "Keep (customized)",
     "recommendation_reason": "Community TDD skills run TDD cycles but lack the user's plan-first / approval-gated workflow (Discover → Plan → Approve → Write). The agent's staged approach is a deliberate convention, not a gap to fill.",
     "first_flagged": "2026-11-10"
+  },
+  {
+    "artifact": "playwright-cli",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/ux-studio/skills/playwright-cli/SKILL.md",
+    "overlap_name": "playwright",
+    "source": "live-marketplace",
+    "recommendation": "Monitor",
+    "recommendation_reason": "Official Microsoft Playwright MCP server provides browser automation infrastructure; custom skill wraps it with Claude Code-specific testing instructions — keep until official plugin's workflow coverage matches.",
+    "first_flagged": "2026-12-03"
+  },
+  {
+    "artifact": "impeccable",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/ux-studio/skills/impeccable/SKILL.md",
+    "overlap_name": "frontend-design",
+    "source": "live-marketplace",
+    "recommendation": "Keep (customized)",
+    "recommendation_reason": "frontend-design generates polished UI code; impeccable adds Playwright-based visual critique, design-taste references, and the full UX build/review loop — custom skill has significantly deeper UX workflow.",
+    "first_flagged": "2026-12-03"
+  },
+  {
+    "artifact": "tech-spec-writer",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/project-design-kit/skills/tech-spec-writer/SKILL.md",
+    "overlap_name": "mattpocock-skills",
+    "source": "live-marketplace",
+    "recommendation": "Monitor",
+    "recommendation_reason": "Matt Pocock's /to-spec skill serves the same spec-synthesis purpose; CLAUDE.md already mandates using mattpocock-skills in the default workflow — consider retiring or delegating to avoid duplication.",
+    "first_flagged": "2026-12-03"
+  },
+  {
+    "artifact": "design-workflow",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/project-design-kit/skills/design-workflow/SKILL.md",
+    "overlap_name": "mattpocock-skills",
+    "source": "live-marketplace",
+    "recommendation": "Monitor",
+    "recommendation_reason": "Matt Pocock's /grill-with-docs covers the design-interview workflow; CLAUDE.md already mandates that skill — the custom design-workflow may be redundant. Worth reviewing for unique steps before retiring.",
+    "first_flagged": "2026-12-03"
+  },
+  {
+    "artifact": "orchestrator",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/agent-orchestra/skills/orchestrator/SKILL.md",
+    "overlap_name": "feature-dev",
+    "source": "live-marketplace",
+    "recommendation": "Monitor",
+    "recommendation_reason": "feature-dev provides specialized agents for codebase exploration, architecture design and quality review; agent-orchestra adds Postgres-backed shared memory and a fuller multi-agent lifecycle — partial overlap worth tracking.",
+    "first_flagged": "2026-12-03"
   }
 ]

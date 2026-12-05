@@ -7,7 +7,7 @@
     "source": "web-search",
     "overlap_url": "https://awesome.ecosyste.ms/projects/github.com%2Frvdbreemen%2Fadr-kit",
     "recommendation": "Monitor",
-    "recommendation_reason": "adr-kit is an actively maintained Claude Code ADR toolkit with templates and a session-start health detector; user's version has project-specific templates and conventions — worth re-checking for feature parity.",
+    "recommendation_reason": "adr-kit is an actively maintained Claude Code ADR toolkit with templates and a session-start health detector; user's version has project-specific templates and conventions \u2014 worth re-checking for feature parity.",
     "first_flagged": "2026-11-10"
   },
   {
@@ -18,7 +18,7 @@
     "source": "web-search",
     "overlap_url": "https://skills.sh/trailofbits/skills/devcontainer-setup",
     "recommendation": "Monitor",
-    "recommendation_reason": "trailofbits/devcontainer-setup detects language stack and scaffolds .devcontainer/ similarly; user's version has custom templates (Node/Python/Ubuntu defaults) and reference files — keep unless trail-of-bits version covers those.",
+    "recommendation_reason": "trailofbits/devcontainer-setup detects language stack and scaffolds .devcontainer/ similarly; user's version has custom templates (Node/Python/Ubuntu defaults) and reference files \u2014 keep unless trail-of-bits version covers those.",
     "first_flagged": "2026-11-10"
   },
   {
@@ -29,7 +29,40 @@
     "source": "web-search",
     "overlap_url": "https://claudemarketplaces.com/skills/am-will/codex-skills/tdd-test-writer",
     "recommendation": "Keep (customized)",
-    "recommendation_reason": "Community TDD skills run TDD cycles but lack the user's plan-first / approval-gated workflow (Discover → Plan → Approve → Write). The agent's staged approach is a deliberate convention, not a gap to fill.",
+    "recommendation_reason": "Community TDD skills run TDD cycles but lack the user's plan-first / approval-gated workflow (Discover \u2192 Plan \u2192 Approve \u2192 Write). The agent's staged approach is a deliberate convention, not a gap to fill.",
     "first_flagged": "2026-11-10"
+  },
+  {
+    "artifact": "playwright-cli",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/ux-studio/skills/playwright-cli/SKILL.md",
+    "overlap_name": "playwright",
+    "source": "live-marketplace",
+    "overlap_description": "Browser automation and end-to-end testing, including screenshots, form filling, and test workflows.",
+    "recommendation": "Monitor",
+    "recommendation_reason": "Official marketplace playwright plugin covers the same core purpose (browser automation, E2E testing); user's version may have custom conventions \u2014 check if the official plugin fully covers the use case.",
+    "first_flagged": "2026-12-05"
+  },
+  {
+    "artifact": "impeccable",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/ux-studio/skills/impeccable/SKILL.md",
+    "overlap_name": "frontend-design",
+    "source": "live-marketplace",
+    "overlap_description": "Polished frontend interfaces.",
+    "recommendation": "Monitor",
+    "recommendation_reason": "frontend-design from official marketplace targets the same core purpose (polished frontend UI); user's impeccable also covers critique, audit, animate \u2014 worth checking if official plugin is a superset.",
+    "first_flagged": "2026-12-05"
+  },
+  {
+    "artifact": "test-writer",
+    "artifact_type": "agent",
+    "artifact_path": "agents/test-writer.md",
+    "overlap_name": "mattpocock-skills",
+    "source": "live-marketplace",
+    "overlap_description": "Engineering skills for TDD, code review, and domain modeling.",
+    "recommendation": "Keep (customized)",
+    "recommendation_reason": "mattpocock-skills includes TDD skills, but test-writer has a unique plan-first/approval-gated workflow (Discover -> Plan -> Approve -> Write) that the official skills lack.",
+    "first_flagged": "2026-12-05"
   }
 ]

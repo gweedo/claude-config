@@ -19,7 +19,7 @@
     "overlap_url": "https://skills.sh/trailofbits/skills/devcontainer-setup",
     "recommendation": "Monitor",
     "recommendation_reason": "trailofbits/devcontainer-setup detects language stack and scaffolds .devcontainer/ similarly; user's version has custom templates (Node/Python/Ubuntu defaults) and reference files — keep unless trail-of-bits version covers those.",
-    "first_flagged": "2026-11-10"
+    "first_flagged": "2026-11-09"
   },
   {
     "artifact": "test-writer",
@@ -31,5 +31,101 @@
     "recommendation": "Keep (customized)",
     "recommendation_reason": "Community TDD skills run TDD cycles but lack the user's plan-first / approval-gated workflow (Discover → Plan → Approve → Write). The agent's staged approach is a deliberate convention, not a gap to fill.",
     "first_flagged": "2026-11-10"
+  },
+  {
+    "artifact": "orchestrator",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/agent-orchestra/skills/orchestrator/SKILL.md",
+    "overlap_name": "yonatangross/orchestkit multi-agent-orchestration",
+    "source": "web-search",
+    "overlap_url": "https://claudemarketplaces.com/skills/yonatangross/orchestkit/agent-orchestration",
+    "recommendation": "Monitor",
+    "recommendation_reason": "orchestkit covers fan-out/fan-in and supervisor routing (~213 stars); user's version adds a plan-gated approval step and project-specific Developer/Architect roles not found in orchestkit.",
+    "first_flagged": "2026-11-14"
+  },
+  {
+    "artifact": "cicd-designer",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/project-design-kit/skills/cicd-designer/SKILL.md",
+    "overlap_name": "wshobson/agents cicd-automation",
+    "source": "web-search",
+    "overlap_url": "https://www.vibeindex.ai/plugins/wshobson/agents/cicd-automation",
+    "recommendation": "Monitor",
+    "recommendation_reason": "wshobson/cicd-automation has 37k installs and 4 skills covering GitHub Actions, GitLab CI, and secrets; user's version is design+doc focused with a stage-by-stage workflow — keep for now, monitor for feature parity.",
+    "first_flagged": "2026-11-14"
+  },
+  {
+    "artifact": "playwright-cli",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/ux-studio/skills/playwright-cli/SKILL.md",
+    "overlap_name": "playwright",
+    "source": "live-marketplace",
+    "overlap_url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/.claude-plugin/marketplace.json",
+    "recommendation": "Monitor",
+    "recommendation_reason": "Official marketplace playwright plugin covers the same core purpose (browser automation, E2E testing); user's version may have custom conventions — check if the official plugin fully covers the use case.",
+    "overlap_description": "Browser automation and end-to-end testing, including screenshots, form filling, and test workflows.",
+    "first_flagged": "2026-11-30"
+  },
+  {
+    "artifact": "impeccable",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/ux-studio/skills/impeccable/SKILL.md",
+    "overlap_name": "frontend-design",
+    "source": "live-marketplace",
+    "recommendation": "Monitor",
+    "recommendation_reason": "frontend-design from official marketplace targets the same core purpose (polished frontend UI); user's impeccable also covers critique, audit, animate — worth checking if official plugin is a superset.",
+    "overlap_description": "Polished frontend interfaces.",
+    "first_flagged": "2026-12-03"
+  },
+  {
+    "artifact": "tech-spec-writer",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/project-design-kit/skills/tech-spec-writer/SKILL.md",
+    "overlap_name": "mattpocock-skills",
+    "source": "live-marketplace",
+    "recommendation": "Monitor",
+    "recommendation_reason": "Matt Pocock's /to-spec skill serves the same spec-synthesis purpose; CLAUDE.md already mandates using mattpocock-skills in the default workflow — consider retiring or delegating to avoid duplication.",
+    "first_flagged": "2026-10-25"
+  },
+  {
+    "artifact": "design-workflow",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/project-design-kit/skills/design-workflow/SKILL.md",
+    "overlap_name": "mattpocock-skills",
+    "source": "live-marketplace",
+    "recommendation": "Monitor",
+    "recommendation_reason": "Matt Pocock's /grill-with-docs covers the design-interview workflow; CLAUDE.md already mandates that skill — the custom design-workflow may be redundant. Worth reviewing for unique steps before retiring.",
+    "first_flagged": "2026-12-03"
+  },
+  {
+    "artifact": "orchestrator",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/agent-orchestra/skills/orchestrator/SKILL.md",
+    "overlap_name": "feature-dev",
+    "source": "live-marketplace",
+    "recommendation": "Monitor",
+    "recommendation_reason": "feature-dev provides specialized agents for codebase exploration, architecture design and quality review; agent-orchestra adds Postgres-backed shared memory and a fuller multi-agent lifecycle — partial overlap worth tracking.",
+    "first_flagged": "2026-11-01"
+  },
+  {
+    "artifact": "test-writer",
+    "artifact_type": "agent",
+    "artifact_path": "agents/test-writer.md",
+    "overlap_name": "mattpocock-skills",
+    "source": "live-marketplace",
+    "overlap_description": "Engineering skills for TDD, code review, and domain modeling.",
+    "recommendation": "Keep (customized)",
+    "recommendation_reason": "mattpocock-skills includes TDD skills, but test-writer has a unique plan-first/approval-gated workflow (Discover -> Plan -> Approve -> Write) that the official skills lack.",
+    "first_flagged": "2026-10-25"
+  },
+  {
+    "artifact": "file-review",
+    "artifact_type": "skill",
+    "artifact_path": "plugins/local/devcontainer-tools/skills/file-review/SKILL.md",
+    "overlap_name": "code-review",
+    "source": "live-marketplace",
+    "recommendation": "Monitor",
+    "recommendation_reason": "code-review (marketplace) and file-review both review code for quality/correctness; file-review is more generic/stack-agnostic while marketplace version targets PR diffs",
+    "first_flagged": "2026-10-05"
   }
 ]
